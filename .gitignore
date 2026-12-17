@@ -1,0 +1,15 @@
+# Gradle / Android Studio
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+# Backend
+microservices/.gradle/
+microservices/build/
+microservices/data/
+**/build/
+# NOTA: keystore/ NO se ignora: la evaluación exige entregar el .jks y su configuración.

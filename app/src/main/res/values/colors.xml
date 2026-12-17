@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="stock_primary">#0F766E</color>
+    <color name="stock_primary_dark">#115E59</color>
+    <color name="stock_background">#F5F7F6</color>
+    <color name="ic_launcher_background">#0F766E</color>
+</resources>

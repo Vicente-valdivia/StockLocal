@@ -1,0 +1,33 @@
+### Pruebas rápidas del backend (extensión REST Client de VS Code / HTTP Client de IntelliJ)
+
+### 1. Login (devuelve token)
+POST http://localhost:8081/auth/login
+Content-Type: application/json
+
+{ "email": "ventas@stocklocal.cl", "password": "Clave1234" }
+
+### 2. Productos (reemplaza TOKEN por el token obtenido)
+GET http://localhost:8082/products
+Authorization: Bearer TOKEN
+
+### 3. Crear despacho (descuenta stock)
+POST http://localhost:8083/dispatches
+Authorization: Bearer TOKEN
+Content-Type: application/json
+
+{
+  "customerName": "Cliente Demo",
+  "customerPhone": "912345678",
+  "address": "Av. Libertad 123, Viña del Mar",
+  "notes": "Tocar el timbre",
+  "courierId": 4,
+  "courierName": "Repartidor Demo",
+  "items": [ { "productId": 1, "quantity": 2 } ]
+}
+
+### 4. Resumen de despachos
+GET http://localhost:8083/dispatches/summary
+Authorization: Bearer TOKEN
+
+### 5. API externa
+GET https://mindicador.cl/api
