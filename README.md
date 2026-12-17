@@ -41,7 +41,18 @@ Aplicación móvil Android (Kotlin + Jetpack Compose) con backend en microservic
 
 ---
 
-## 2. Arquitectura
+### 2. Usuarios de prueba
+
+Contraseña general para todos los perfiles: `Clave1234`
+
+| Rol | Correo electrónico |
+|---|---|
+| Administrador | `admin@stocklocal.cl` |
+| Bodeguero | `bodega@stocklocal.cl` |
+| Vendedor | `ventas@stocklocal.cl` |
+| Repartidor | `reparto@stocklocal.cl` |
+
+## 3. Arquitectura
 
 ```text
 StockLocal/
