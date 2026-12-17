@@ -9,7 +9,7 @@ Aplicación móvil Android (Kotlin + Jetpack Compose) con backend en microservic
 | **Nombre de la app** | StockLocal |
 | **Integrante** | Vicente Valdivia — Sección 002D (Proyecto individual) |
 | **Repositorio** | https://github.com/Vicente-valdivia/StockLocal |
-| **Tablero Trello** | [URL del tablero] (estructura en `docs/PLAN_TRELLO.md`) |
+| **Tablero Trello** | https://trello.com/invite/b/6b24273a18a9ec0c95461472/ATTI96a6e3ba0c55055e43801850bb72018b9B1E94C9/stocklocal-examen-final |
 
 ---
 
